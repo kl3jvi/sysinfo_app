@@ -9,4 +9,4 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - run: ./gradlew :app:assembleDebug
       - uses: spawndroid/cli@v0.3.1
-        with: { api-key: "${{ secrets.SPAWNDROID_API_KEY }}", app: "app/build/outputs/apk/debug/*.apk" }
+        with: { api-key: "${{ secrets.SPAWNDROID_API_KEY }}", app: "app/build/outputs/apk/debug/app-universal-debug.apk" }
